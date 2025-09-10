@@ -1,0 +1,92 @@
+body{
+    background-color: #f9f9f9;font-family: Arial, Helvetica, sans-serif;color: #333;
+    margin: 0px;
+}
+header{
+    background-color: #2c3e50;color: white;padding :15px; display: flex;
+    justify-content:space-between;align-items: center;
+}
+nav a{
+    color: white;text-decoration: none;font-weight: bold;margin: 0 10px;
+}
+nav a:hover{
+    color:aqua;
+}
+.hero{
+    background: url("https://picsum.photos/1200/400?travel") center/cover no-repeat;
+    color: white;padding: 100px 20px 100px 20px; text-align: center;
+}
+.container{
+    display: flex;gap: 20px;padding: 30px;flex-wrap: wrap;
+    justify-content: space-around;
+}
+.cards{
+    flex: 1;border-radius: 10px;background-color: white;box-shadow: 0 5px 11px black;padding: 15px;
+    min-width: 250px;transition: all ease-in 0.5s ;
+}
+.cards:hover{
+    transform: translateY(30px);
+}
+.feedback{
+    display: flex;gap: 20px;flex-wrap: wrap;padding: 30px;justify-content: space-around;
+}
+.unique{
+    flex: 1;border-radius: 10px;background-color: white;box-shadow: 0 5px 11px black;padding: 15px;
+    min-width: 250px;font-style: italic;
+}
+.contact{
+    background-color: #f39c12;color: white;padding: 40px 20px 40px 20px;text-align: center;
+}
+.contact button{
+    background-color: #2c3e50;color: white;padding: 12px 20px;font-weight: 25px;
+    font-size: 25px;border-radius: 10px;
+}
+footer{
+    background-color: #2c3e50;text-align: center;color: white;padding: 20px;margin-top: 20px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+figure{
+   width: 400px;
+}
+figure img{
+    border-radius: 10px;width: 450px;height: 300px;
+}
+figcaption{
+    text-align: center;font-weight: bold;
+}
+.Transport{
+    padding: 20px;margin: 25px;background-color:bisque;
+}
+.hotels{
+    padding: 20px;margin: 25px;background-color: bisque;
+}
+.grid{
+    display: grid;grid-template-columns: 1fr 2fr;gap: 20px;padding: 20px;
+    min-height: 70vh;
+}
+.sidework{
+    background-color: #ecf0f1;border-radius: 20px;box-shadow: 0 5px 13px black; padding: 15px;
+}
+.sidework h2{
+    text-align: center;
+}
+.phone{
+    display: grid;place-items: center; background-color: #ecf0f1;box-shadow:  0 5px 13px black;
+    border-radius:20px ;padding: 15px;
+}
+.booking-form{
+    display: grid;gap: 20px;width: 90%;max-width: 400px;
+}
+.booking-form input{
+    border-radius: 10px;padding: 20px;border: 1px solid #ccc;margin: 10px;
+}
+.booking-form textarea{
+    border-radius: 10px;padding: 20px;border: 1px solid #ccc;margin: 10px;
+}
+.booking-form button{
+    background-color: #2c3e50;color: white;padding: 15px;border-radius: 10px;font-weight: bold;
+    font-size: 20px;
+}
